@@ -4,6 +4,8 @@ Grimoire keeps reusable agent procedures in one Git checkout. Install a skill on
 and local Codex projects can read edits through a directory symlink.
 Use `$create-handoff` after installation to prepare a
 chat-only Markdown handoff for a fresh conversation.
+Use `$current-status` for a brief, read-only update on progress and next steps.
+Use `$complete-phase` to review, finish and verify an agreed phase.
 [Browse the generated catalog](docs/CATALOG.md).
 
 ## Quick start
