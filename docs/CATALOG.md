@@ -4,4 +4,6 @@
 
 ## workflow
 
+- [complete-phase](../skills/workflow/complete-phase/SKILL.md) — Review and finish an explicitly requested phase, feature or implementation by fixing remaining gaps, verifying requirements and updating relevant project records.
 - [create-handoff](../skills/workflow/create-handoff/SKILL.md) — Create a short, chat-only Markdown brief for moving to the next roadmap step, resuming unfinished work or continuing a discussion in a fresh conversation or with another agent.
+- [current-status](../skills/workflow/current-status/SKILL.md) — Give a brief, read-only update on progress, readiness or what comes next for an app, feature, phase or plan.
